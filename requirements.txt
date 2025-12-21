@@ -1,0 +1,11 @@
+langgraph
+langchain
+openai
+assemblyai
+psycopg2-binary
+qdrant-client
+jira
+python-dotenv
+websockets
+sounddevice
+numpy
